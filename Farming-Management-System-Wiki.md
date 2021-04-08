@@ -9,6 +9,7 @@ We discussed between three project ideas and decided to work on the game project
 We discussed and changed the project idea since most didnt aprove and decided to work on a new project idea.
 We decided that the project should be a Farming Management System.
 We discussed the framework which we will be working on and decided to use Laravel since its in our best interest.
+We decided that the system will be centered around the management (buying and selling) of livestock in a farm
 (Endri Seferi) made the report for this week.
 # WEEK 4 (5 April 2021 - 11 April 2021)
 (Kejdi Domi) started modeling the database.
