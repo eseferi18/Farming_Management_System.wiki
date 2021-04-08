@@ -1,0 +1,24 @@
+# WEEK 4 (5 April 2021 - 11 April 2021)
+* I started modeling the database and discussing with my group about what the main goal of the system will be
+* We decided that the system will be centered around the management (buying and selling) of livestock in a farm
+* I read about Software testing and Git branches these days and decided to be the one who will manage the repository when it comes to branching and working with Git (besides being a developer)
+* I downloaded and researched several design software that will help us through the process
+* It is critical that we decide the roles each and one of us will play in the project as soon as possible
+
+# WEEK 3 (29 March 2021 - 4 April 2021)
+* We had difficulties with choosing the project title so I suggested we build a farm management system
+* I read from Git book and became familiar with the concepts of remote repositories
+* I read 100 pages from our course book and became familiar with most software development techniques which I introduced to our group
+* We discussed about the roles we will take in the group in our Whatsapp group but didn't come to a conclusion
+
+
+# WEEK 2 (22 March 2021 - 28 March 2021)**
+* We had our first meeting where it was decided that I should be the one to write the meeting report
+* I downloaded and started reading a book about Git (I became familiar with the most basic commands)
+* I introduced the group to Laravel framework and encouraged them to learn about it
+* I suggested 2 ideas for what the project could be about
+* I read 100 pages from our Software Engineering book (that was suggested to us by the professor)
+* A Whatsapp group was created
+
+# WEEK 1  (15 March 2021 - 21 March 2021)
+The groups were not chosen this week so we did not work on the project
