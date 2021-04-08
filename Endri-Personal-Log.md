@@ -2,4 +2,16 @@
 The groups were not chosen this week so we did not work on the project
 # WEEK 2 (22 March 2021 - 28 March 2021)
 We had our first meeting where it was decided that I should be the team leader because it was my idea for the project.
-We discussed that we should learn the git and github for our project so i started by watching tutorials.
+We discussed that we should learn the **git** and **GitHub** for our project so I started by watching tutorials.
+Kejdi Domi suggested that we work with Laravel so I installed **Laravel** and started watching some tutorials since it was new to me.
+A WhatsApp group was created.
+# WEEK 3 (29 March 2021 - 4 April 2021)
+We discussed and didn't see fit to keep going with the game project so we changed it to a Farming Management System Project.
+I added our team name and link to our project in the shared repository by professor.
+I created the repository for our project and created some folders for better organization.
+I designed a simple login page for the project using **FIGMA.**
+# WEEK 4 (5 April 2021 - 11 April 2021)
+I watched more tutorials for the Laravel Framework and had some practice.
+We discussed that I would also be the UX Design artist and will create the design for the pages.
+Since we still have to discuss the functionalities and the properties of the page I made some simple landing pages design just to create a first impression.
+
