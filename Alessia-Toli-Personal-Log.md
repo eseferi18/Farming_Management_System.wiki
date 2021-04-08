@@ -1,0 +1,18 @@
+# WEEK 1 (15 March 2021 - 21 March 2021)
+* The project was not initiated as a result of not choosing the groups.
+# WEEK 2 (22 March 2021 - 28 March 2021)
+* The first meeting took place.
+* We decided our ways of communication and a WhatsApp group was created. 
+* Discussion was made about several ideas proposed by each of the members.
+* I got myself introduced to Git and Laravel framework.
+# WEEK 3 (29 March 2021 - 4 April 2021)
+* After a detailed discussion we decided to start building a farm management system.
+* A discussion took place about the roles of each members but nothing was decided yet.
+* The repository for the project was created.
+* We decided who would be writing the report for the week.
+* I continued expanding my knowledge on Git, Laravel and more software related learning.
+# WEEK 4 (5 April 2021 - 11 April 2021)
+* I researched different technologies that could be used in the project.
+* I made some practice with the framework decided the previous week.
+* We decided about some of the main features that the system will have.
+* We discussed about whether using Tailwind or Bootstrap but no  final decision was made.
