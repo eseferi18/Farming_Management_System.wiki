@@ -4,6 +4,7 @@
 * I read about Software testing and Git branches these days and decided to be the one who will manage the repository when it comes to branching and working with Git (besides being a developer)
 * I downloaded and researched several design software that will help us through the process
 * It is critical that we decide the roles each and one of us will play in the project as soon as possible
+* I want to be the client representative because I believe I can give good insight on what the client will want also repo master
 
 # WEEK 3 (29 March 2021 - 4 April 2021)
 * We had difficulties with choosing the project title so I suggested we build a farm management system
