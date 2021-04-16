@@ -1,3 +1,10 @@
+# WEEK 5 (12 April 2021 - 18 April 2021)
+* Decided 10 most important functional requirements and added them in the requirements specification draft
+* Started learning new technologies like symfony, postgresql and docker
+* Had a meeting with the client where I accessed the notebook where they kept all the recorded data about the farm
+* Took a photo of the organization of the table the client used to organize data (will be used when building the objects)
+* Started planning a demonstration that will show my team how to utilize git, and more importantly git branches, to work on the project
+
 # WEEK 4 (5 April 2021 - 11 April 2021)
 * I started modeling the database and discussing with my group about what the main goal of the system will be
 * We decided that the system will be centered around the management (buying and selling) of livestock in a farm
