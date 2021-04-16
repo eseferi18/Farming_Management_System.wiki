@@ -1,3 +1,7 @@
+# WEEK 5 (12 April 2021 - 18 April 2021)
+* Started fulfilling the requirements specification
+* Finished writing the PRODUCT/SERVICE description from the table of contents.
+* Discussed about server usage.
 # WEEK 4 (5 April 2021 - 11 April 2021)
 * I researched different technologies that could be used in the project.
 * I made some practice with the framework decided the previous week.
