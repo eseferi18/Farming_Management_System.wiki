@@ -2,6 +2,8 @@
 * Started fulfilling the requirements specification
 * Finished writing the PRODUCT/SERVICE description from the table of contents.
 * Discussed about server usage.
+* Researched about the best testing tools.
+* As a Lead QA Tester, I will be responsible for testing and monitoring products to ensure that the finished product is created without defects.
 # WEEK 4 (5 April 2021 - 11 April 2021)
 * I researched different technologies that could be used in the project.
 * I made some practice with the framework decided the previous week.
