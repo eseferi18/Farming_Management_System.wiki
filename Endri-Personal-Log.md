@@ -1,7 +1,7 @@
 # WEEK 5 (12 April 2021 - 18 April 2021)<br>
-Did the login/registration page and uploaded it to my branch.
-Started and uploaded the design for the landing page.
-Made a meeting to divide the work and give my group their jobs.
+Did the login/registration page and uploaded it to my branch.<br>
+Started and uploaded the design for the landing page.<br>
+Made a meeting to divide the work and give my group their jobs.<br>
 # WEEK 4 (5 April 2021 - 11 April 2021)
 I watched more tutorials for the Laravel Framework and had some practice.
 We discussed that I would also be the UX Design artist and will create the design for the pages.
