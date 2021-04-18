@@ -1,4 +1,4 @@
-#WEEK 5 (12 April 2021 - 18 April 2021)
+# WEEK 5 (12 April 2021 - 18 April 2021)<br>
 Did the login/registration page and uploaded it to my branch.
 Started and uploaded the design for the landing page.
 Made a meeting to divide the work and give my group their jobs.
