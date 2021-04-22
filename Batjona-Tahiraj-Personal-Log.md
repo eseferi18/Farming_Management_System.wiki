@@ -1,4 +1,4 @@
-#Week 5 (12 April 2021 - 18 April 2021)
+# Week 5 (12 April 2021 - 18 April 2021)
 After the meeting, we decided to work  with Symfony so, I started watching some tutorials.I also strated fulfilling the requirements specification. Finished writing the PRODUCT/SERVICE description from table of contents in the requirements document. As a tester I started to make some research about the best testing tools.
 # Week 4 ( 5 April 2021 – 11 April 2021)
 We decided about some of the main features and the frameworks that the system will have. We discussed about the roles and designate responsibilities but we could not make a decision.
