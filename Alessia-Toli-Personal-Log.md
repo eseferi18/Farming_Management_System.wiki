@@ -1,6 +1,8 @@
+# WEEK 6 (19 April 2021 - 25 April 2021)
+* Discussed about a conceptual diagram.
 # WEEK 5 (12 April 2021 - 18 April 2021)
 * Started fulfilling the requirements specification
-* Finished writing the PRODUCT/SERVICE description from the table of contents.
+* Finished writing the executive summary from the table of contents.
 * Discussed about server usage.
 * Researched about the best testing tools.
 * As a Lead QA Tester, I will be responsible for testing and monitoring products to ensure that the finished product is created without defects.
