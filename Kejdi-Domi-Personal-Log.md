@@ -1,3 +1,9 @@
+# WEEK 6 (19 April 2021 - 25 April 2021)
+* Created a conceptual diagram to show the setup phase of the website
+* Presented the idea of this conceptual diagram to the group and got their opinions on it for several discussions
+* Learned about the technologies we will use (PHP, jQuery, MySQL, git, etc.)
+* Had a meeting with a client where I conducted an interview to try and decide specifications like price, vaccination, etc., and acquired a veterinarian's contact information which I plan to use to get more insight in medication and certain other aspects.
+
 # WEEK 5 (12 April 2021 - 18 April 2021)
 * Decided 10 most important functional requirements and added them in the requirements specification draft
 * Started learning new technologies like symfony, postgresql and docker
