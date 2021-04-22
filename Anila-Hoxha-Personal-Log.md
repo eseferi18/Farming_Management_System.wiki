@@ -1,3 +1,13 @@
+# WEEK 6 (April 19 - April 25, 2021)
+
+* Discussed the conceptual diagram with the team.
+* Discussed other details in general.
+
+# WEEK 5 (April 12 - April 18, 2021)
+
+* Set up the development environment for Laravel and Symfony.
+* Completed Part 4 of the _Requirements Specifications_ document, related to Use Cases.
+
 # WEEK 4 (April 5 - April 11, 2021)
 
 * Decided to move on with the *Farm Management System* idea.
