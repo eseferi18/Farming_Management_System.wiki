@@ -1,3 +1,9 @@
+# WEEK 8 (3 May 2021 - 9 May 2021)
+* Discussed and gave ideas about other designs.
+* Discussed about other sketches needed.
+* 
+# WEEK 7 (26 April 2021 - 2 May 2021)
+* There was no work done during the Midterms week.
 # WEEK 6 (19 April 2021 - 25 April 2021)
 * Discussed about a conceptual diagram.
 # WEEK 5 (12 April 2021 - 18 April 2021)
