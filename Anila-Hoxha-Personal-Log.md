@@ -1,7 +1,8 @@
 # WEEK 8 (May 3 - May 9, 2021)
 
-* Discussed some sketches with the team
+* Discussed some sketches with the team.
 * Tested one branch in the code repo.
+* Started working on a new branch.
 
 # WEEK 7 (April 26 - May 2, 2021)
 
