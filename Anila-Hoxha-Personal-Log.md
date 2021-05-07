@@ -1,3 +1,12 @@
+# WEEK 8 (May 3 - May 9, 2021)
+
+* Discussed some sketches with the team
+* Tested one branch in the code repo.
+
+# WEEK 7 (April 26 - May 2, 2021)
+
+No work done with the project in the Midterm exams' week.
+
 # WEEK 6 (April 19 - April 25, 2021)
 
 * Discussed the conceptual diagram with the team.
@@ -28,5 +37,5 @@
 * Discussed three initial project ideas and some software development models.
 * I reviewed some basic Git commands to start contributing in the project repository.
 
-<h1>WEEK 1 (March 15 - March 21, 2021)</h1>
+# WEEK 1 (March 15 - March 21, 2021)
 No work done with the project.
