@@ -1,5 +1,7 @@
 # WEEK 8 (3 May 2021 - 9 May 2021)
-* 
+* Considered different aspects of UX design
+* Uploaded a sketch to repo
+* Did some simple sketches using figma
 
 # WEEK 7 (26 April 2021 - 2 May 2021) (Midterm Week)
 * We did nothing this week apart from preparing for midterms
