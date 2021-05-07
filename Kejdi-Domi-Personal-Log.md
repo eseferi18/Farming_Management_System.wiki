@@ -1,3 +1,9 @@
+# WEEK 8 (3 May 2021 - 9 May 2021)
+* 
+
+# WEEK 7 (26 April 2021 - 2 May 2021) (Midterm Week)
+* We did nothing this week apart from preparing for midterms
+
 # WEEK 6 (19 April 2021 - 25 April 2021)
 * Created a conceptual diagram to show the setup phase of the website
 * Presented the idea of this conceptual diagram to the group and got their opinions on it for several discussions
