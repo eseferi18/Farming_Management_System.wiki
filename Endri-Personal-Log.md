@@ -1,13 +1,13 @@
-#WEEK 8 (3 May 2021 - 9 May 2021)<br>
-*Started designing the after registration page.<br>
-*Made some code editing of landing page since it had a bad format.<br>
-*Made a research for different UX designs to suit our app.<br>
-#WEEK 7 (26 April 2021 - 2 May 2021) (Midterm Week)<br>
-*I didn't do anything because I was preparing for midterms.<br>
-#WEEK 6 (19 April 2021 - 25 April 2021)<br>
-*Tried some new designs for the setup page.<br>
-*Made a meeting to discuss some use case diagrams.<br>
-*Did the landing page and uploaded it to my branch.<br>
+# WEEK 8 (3 May 2021 - 9 May 2021)<br>
+* Started designing the after registration page.<br>
+* Made some code editing of landing page since it had a bad format.<br>
+* Made a research for different UX designs to suit our app.<br>
+# WEEK 7 (26 April 2021 - 2 May 2021) (Midterm Week)<br>
+* I didn't do anything because I was preparing for midterms.<br>
+# WEEK 6 (19 April 2021 - 25 April 2021)<br>
+* Tried some new designs for the setup page.<br>
+* Made a meeting to discuss some use case diagrams.<br>
+* Did the landing page and uploaded it to my branch.<br>
 # WEEK 5 (12 April 2021 - 18 April 2021)<br>
 * Did the login/registration page and uploaded it to my branch.<br>
 * Started and uploaded the design for the landing page.<br>
