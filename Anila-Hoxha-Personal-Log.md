@@ -1,3 +1,7 @@
+# WEEK 8 (May 10 - May 16, 2021)
+
+* Working on the new branches for user registration and farm creation.
+
 # WEEK 8 (May 3 - May 9, 2021)
 
 * Discussed some sketches with the team.
