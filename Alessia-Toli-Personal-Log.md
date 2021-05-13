@@ -1,3 +1,5 @@
+# WEEK 9 (May 10 - May 16, 2021)
+* Did a research about the organization of the webpage.
 # WEEK 8 (3 May 2021 - 9 May 2021)
 * Discussed and gave ideas about other designs.
 * Did and discussed about other sketches needed.
