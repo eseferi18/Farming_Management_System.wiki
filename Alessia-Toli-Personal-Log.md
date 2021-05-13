@@ -1,6 +1,6 @@
 # WEEK 8 (3 May 2021 - 9 May 2021)
 * Discussed and gave ideas about other designs.
-* Discussed about other sketches needed.
+* Did and discussed about other sketches needed.
 * Learned about unit testing and its tools.
 # WEEK 7 (26 April 2021 - 2 May 2021)
 * There was no work done during the Midterms week.
