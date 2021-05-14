@@ -1,5 +1,5 @@
 # WEEK 9 (May 10 - May 16, 2021)
-* Did the research about the organization of the webpage, how will the crops, livestock, market etc be.
+* As a researcher, I did the research about the organization of the webpage, how will the crops, livestock, market etc be.
 # WEEK 8 (3 May 2021 - 9 May 2021)
 * Discussed and gave ideas about other designs.
 * Did and discussed about other sketches needed.
