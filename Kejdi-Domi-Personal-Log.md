@@ -1,4 +1,15 @@
 # WEEK 10 (17 May 2021)
+* Constructed the Owner class based on requirements
+* Constructed the Farm class Based on requirements
+* Derived 2 main classes, namely, Livestock and Crop class from the information we need for Farm class
+* Defined 1 helper class called Money (did research on this class and it currently exists implemented in PHP but I am considering building it myself as it will have only a fraction of the implementation I saw in the web)
+* Derived 4 classes from the Livestock class, namely, Horse, Calf, Chicken, and Goat.
+* Derived Cow class from the Calf class, also derived Sheep class from Goat class
+* Defined a helper class called Vaccination which plays a role in the composition of the Livestock class
+* Defined a helper class called BovidaeID to represent an ID issued to the Calf and Cow class (identifier which is found in the cow's ears)(it seemed appropriate to separate this identifier as it has some sort of meaning for example, an identifier with values AL xxxxxx 06 means that the cow or calf was raised in Albania, Durres)
+* For each class I defined the attributes as private attributes and defined Getters and Setters
+* For each class I considered and defined public methods that do specific things mostly related to calculating profit.
+* Considered the relationships of each class with each other (many of which are aggregations and inheritances)
 * Added more entities to the full class diagram (Buyer, Supplier, Worker, LegalDocument)
 
 # WEEK 9 (10 May 2021 - 16 May 2021)
