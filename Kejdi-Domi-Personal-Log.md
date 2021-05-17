@@ -10,7 +10,7 @@
 * For each class I defined the attributes as private attributes and defined Getters and Setters
 * For each class I considered and defined public methods that do specific things mostly related to calculating profit.
 * Considered the relationships of each class with each other (many of which are aggregations and inheritances)
-* Added more entities to the full class diagram (Buyer, Supplier, Worker, LegalDocument)
+* Added more entities to the full class diagram (Buyer, Supplier, Worker, LegalDocument, Receipt, Vet, Schedule)
 
 # WEEK 9 (10 May 2021 - 16 May 2021)
 * We separated the work and goals in the meeting
