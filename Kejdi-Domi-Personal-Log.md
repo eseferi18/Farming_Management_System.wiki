@@ -1,3 +1,10 @@
+# WEEK 10 (17 May 2021)
+* Added more entities to the full class diagram (Buyer, Supplier, Worker, LegalDocument)
+
+# WEEK 9 (10 May 2021 - 16 May 2021)
+* We separated the work and goals in the meeting
+* I added the full class diagram draft
+
 # WEEK 8 (3 May 2021 - 9 May 2021)
 * Considered different aspects of UX design
 * Uploaded a sketch to repo
