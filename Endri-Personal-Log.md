@@ -1,3 +1,12 @@
+# WEEK 10 (17 May 2021 - 23 May 2021)
+* Got the research and based on the research started the design for the other pages.<br>
+* Started making use case diagrams.<br>
+* Started programming the Home Page of the app.<br>
+* Made a simple design of the important pages such as crops and livestocks.<br>
+# WEEK 9 (10 May 2021 - 16 May 2021)<br>
+* We separated the detailed work for the project.
+* I set Alesia & Batjona to make a detailed research for the organization of the application.
+* Edited some bad design of the app.
 # WEEK 8 (3 May 2021 - 9 May 2021)<br>
 * Started designing the after registration page.<br>
 * Made some code editing of landing page since it had a bad format.<br>
