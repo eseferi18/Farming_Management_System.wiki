@@ -5,7 +5,7 @@
 * Made a simple design of the important pages such as crops and livestocks.<br>
 # WEEK 9 (10 May 2021 - 16 May 2021)<br>
 * We separated the detailed work for the project.
-* I set Alesia & Batjona to make a detailed research for the organization of the application.
+* I set Alesia & Batjona to make a detailed research for the structure of the farming systems.
 * Edited some bad design of the app.
 # WEEK 8 (3 May 2021 - 9 May 2021)<br>
 * Started designing the after registration page.<br>
