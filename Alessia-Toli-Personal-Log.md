@@ -1,3 +1,5 @@
+# WEEK 10 (May 17 - May 23, 2021)
+* Finished writing a detailed research
 # WEEK 9 (May 10 - May 16, 2021)
 * As a researcher, I did the research about the organization of the webpage, how will the crops, livestock, market etc be.
 * I listed and reviewed all the necessary elements that each farming management system needs.
