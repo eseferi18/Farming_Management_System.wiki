@@ -1,4 +1,9 @@
-# WEEK 8 (May 10 - May 16, 2021)
+# WEEK 10 (May 17 - May 23, 2021)
+
+* Working on the branches.
+* Created the first draft of the Use Case diagram.
+
+# WEEK 9 (May 10 - May 16, 2021)
 
 * Working on the new branches for user registration and farm creation.
 
