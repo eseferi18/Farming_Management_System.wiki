@@ -1,7 +1,8 @@
 # WEEK 10 (May 17 - May 23, 2021)
 
-* Working on the branches.
+* Working on the code branches.
 * Created the first draft of the Use Case diagram.
+* Discussed about the research.
 
 # WEEK 9 (May 10 - May 16, 2021)
 
