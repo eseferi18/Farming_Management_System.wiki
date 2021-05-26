@@ -1,3 +1,9 @@
+# WEEK 11 (24 May 2021 - 30 May 2021)<br>
+* Committed the Landing Page and the login/register page to the main branch.<br>
+* Starting to code the front-end of Crops and Livestocks.<br>
+* Making repairs on the code of login and register page.<br>
+* Designing the Market Page.<br>
+* Researching about Laravel Front-end.
 # WEEK 10 (17 May 2021 - 23 May 2021)
 * Got the research and based on the research started the design for the other pages.<br>
 * Started making use case diagrams.<br>
