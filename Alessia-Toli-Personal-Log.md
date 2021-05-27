@@ -1,7 +1,7 @@
 # WEEK 11 (24 May 2021 - 30 May 2021)
 * Continued exploring Laravel.
 * Checked the created diagrams.
-# Created new diagrams.
+*  Created new diagrams.
 * Learned about .blade.php files.
 # WEEK 10 (May 17 - May 23, 2021)
 * Finished writing a detailed research about the management system.
