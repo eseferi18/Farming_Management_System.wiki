@@ -1,3 +1,8 @@
+# WEEK 11 (24 May 2021 - 30 May 2021)
+* Constructed Employee Use Case Diagram, wrote scenarios in the 1.1 version of Requirements document
+* Constructed Owner Use Case Diagram, wrote scenarios in the 1.1 version of Requirements document
+* Committed changes to GitHub
+
 # WEEK 10 (17 May 2021 - 23 May 2021)
 * Constructed the Owner class based on requirements
 * Constructed the Farm class Based on requirements
