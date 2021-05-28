@@ -1,3 +1,7 @@
+# WEEK 11 (May 24 - May 30, 2021)
+
+* Created ER diagram (Draft 1).
+
 # WEEK 10 (May 17 - May 23, 2021)
 
 * Working on the code branches.
