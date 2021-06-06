@@ -2,6 +2,7 @@
 * Created How to set up git (for developers).txt document to show my team members how to control this repository entirely from their computers
 * Added Economist and Manager use cases and modified Owner and Employee use cases
 * Added after careful consideration some non-functional requirements
+* Finished functional requirements (total 28)
 
 # WEEK 11 (24 May 2021 - 30 May 2021)
 * Constructed Employee Use Case Diagram, wrote scenarios in the 1.1 version of Requirements document
