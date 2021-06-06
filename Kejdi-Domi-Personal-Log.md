@@ -3,6 +3,7 @@
 * Added Economist and Manager use cases and modified Owner and Employee use cases
 * Added after careful consideration some non-functional requirements
 * Finished functional requirements (total 28, specified in Requirements Specification - v1.2.pdf)
+* Added full use case diagram
 
 # WEEK 11 (24 May 2021 - 30 May 2021)
 * Constructed Employee Use Case Diagram, wrote scenarios in the 1.1 version of Requirements document
