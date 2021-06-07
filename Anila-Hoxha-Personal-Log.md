@@ -1,3 +1,13 @@
+# WEEK 13 (June 7 - June 13, 2021)
+
+* Completed Non-Functional Requirements.
+* Updated Use Cases on the Requirements Specifications document (v1.3).
+
+# WEEK 12 (May 31 - June 6, 2021)
+
+* Started working on Activity and State diagrams.
+* Continued working on the system development.
+
 # WEEK 11 (May 24 - May 30, 2021)
 
 * Created ER diagram (Draft 1).
