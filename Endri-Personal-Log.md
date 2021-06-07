@@ -1,3 +1,9 @@
+# WEEK 12 (31 May 2021 - 6 June 2021)<br>
+* Made the Crop_Plant_Time design and uploaded it.<br>
+* Worked with front-end of home page.<br>
+* Worked with the navbar.<br>
+* Made the Employee_Tasks design and uploaded it.<br>
+* Made the Employee design and uploaded it.<br>
 # WEEK 11 (24 May 2021 - 30 May 2021)<br>
 * Committed the Landing Page and the login/register page to the main branch.<br>
 * Starting to code the front-end of Crops and Livestocks.<br>
