@@ -2,6 +2,8 @@
 
 * Completed Non-Functional Requirements.
 * Updated Use Cases on the Requirements Specifications document (v1.3).
+* Completed User Scenarios.
+* Created Activity Diagrams.
 
 # WEEK 12 (May 31 - June 6, 2021)
 
