@@ -1,7 +1,7 @@
 # WEEK 13 (June 7 - June 13, 2021)
 # WEEK 12 (31 May 2021 - 6 June 2021)
-* Finished sequence diagram.
-* Finished collaboration diagram.
+* Started working on sequence diagram.
+* Started working on collaboration diagram.
 * Created user scenarios. 
 # WEEK 11 (24 May 2021 - 30 May 2021)
 * Continued exploring Laravel.
