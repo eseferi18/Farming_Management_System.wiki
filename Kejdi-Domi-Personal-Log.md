@@ -1,3 +1,12 @@
+# WEEK 13 (7 June 2021 - 13 June 2021)
+* Created branch kejdi-code
+* Pushed first commit to kejdi-code
+* implemented simple outline and authentication
+* created buyer CRUD functionality and crop CRUD functionality
+* added pagination to the current tables
+* created new branch called permissions
+* added user roles and form validations + permission elements 
+
 # WEEK 12 (31 May 2021 - 6 June 2021)
 * Created How to set up git (for developers).txt document to show my team members how to control this repository entirely from their computers
 * Added Economist and Manager use cases and modified Owner and Employee use cases
