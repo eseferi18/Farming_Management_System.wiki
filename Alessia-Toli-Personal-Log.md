@@ -1,4 +1,6 @@
 # WEEK 13 (June 7 - June 13, 2021)
+* Finished the collaboration diagram.
+* Finished the sequence diagram.
 # WEEK 12 (31 May 2021 - 6 June 2021)
 * Started working on sequence diagram.
 * Started working on collaboration diagram.
