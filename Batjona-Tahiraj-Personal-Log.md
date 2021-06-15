@@ -1,3 +1,11 @@
+# Week 13 (7 June 2021 - 13 June 2021)
+In this week , I finished the data flow diagrams diagrams and uploaded them.
+# Week 12 (31 May 2021 - 6 June 2021)
+I started to work with data flow diagrams. Created the zero data flow diagram and first level diagram. Also made a research about sequence diagram.
+# Week 11 (24 May 2021 - 30 May 2021)
+In this week, continued working on laravel.Also made some research about diagrams.
+# Week 10 (17 May 2021 - 23 May 2021)
+In this week, I finished writing a detailed research about the management system.Also, discussed about use cases diagram.
 # Week 9 (10 May 2021 - 16 May 2021)
 What I had to do during this week was the research about the organization of the webpage, how will the crops, livestock, market etc be.
 I also listed and reviewed all the necessary elements that each farming management system needs.
