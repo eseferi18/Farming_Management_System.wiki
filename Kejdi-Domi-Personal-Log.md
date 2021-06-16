@@ -1,3 +1,16 @@
+# FINAL WEEK 14 (14 June 2021 - 16 June 2021)
+* created views for market and also vaccines + livestock + vets table
+* livestock implemented until now just as a table with foreign keys related to buyer, vaccine and supplier
+* full crud implementation of CRUD functionality of supplier 
+* full CRUD functionality of vet and also relationship between vets and vaccines
+* created database relational schema and uploaded it GitHub
+* added sections 5 and 6 to requirement specification document (created )
+> - explained how an outsider can implement the project
+> - created Activity Table, PERT chart and Gantt chart in an effort to show the project planning done
+* created a .gitignore file so users don't have to clone certain files when cloning from GitHub repo
+* merged kejdi-code with main as the final merge 
+* resolved merge conflicts
+
 # WEEK 13 (7 June 2021 - 13 June 2021)
 * Created branch kejdi-code
 * Pushed first commit to kejdi-code
